@@ -1,0 +1,22 @@
+{
+  "name": "manhunt",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "check": "tsc -p .",
+    "build": "node web/build.mjs",
+    "e2e": "node web/build.mjs && node test/e2e.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "aedes": "^2.2.1",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.9.0",
+    "ws": "^8.23.4"
+  },
+  "dependencies": {
+    "jsqr": "^1.4.0",
+    "qrcode-generator": "^1.4.4"
+  }
+}
